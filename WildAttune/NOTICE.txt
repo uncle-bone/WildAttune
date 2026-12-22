@@ -1,0 +1,15 @@
+WildAttune
+
+WildAttune is an edited copy of Attune 16001-52 for World of Warcraft Forever.
+
+Original Attune addon, code, data and art:
+Copyright (c) 2019-2026 by Antoine Desmarets.
+Cixi Delmont / Gaya Greyhoof of Wow Forever Horde.
+All rights reserved.
+
+Bundled libraries in WildAttune/Libs keep their own licenses and authors.
+
+Changes in WildAttune:
+- Renamed the addon, saved settings, chat prefixes, frames and chat messages.
+- Added a one-time import of Attune saved settings and progress.
+- Added a WildAttune addon icon.

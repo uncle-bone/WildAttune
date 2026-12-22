@@ -1,0 +1,30 @@
+## Interface: 16001, 120100, 120105, 120107
+## Title: WildAttune
+## Author: Cixi Delmont (WildAttune edit)
+## Notes: Track raid attunements and dungeon quest progress. Type /wildattune to start.
+## Category: Quests
+## Category-deDE: Quests
+## Category-esES: Misiones
+## Category-esMX: Misiones
+## Category-frFR: Quêtes
+## Category-itIT: Missioni
+## Category-koKR: 퀘스트
+## Category-ptBR: Missões
+## Category-ruRU: Задания
+## Category-zhCN: 任务
+## Category-zhTW: 任務
+## IconTexture: Interface\AddOns\WildAttune\Images\wildattune_icon.tga
+## SavedVariables: WildAttune_DB, Attune_DB
+## SavedVariablesPerCharacter: WildAttuneLastViewed, WildAttuneTreeExpandStatus, AttuneLastViewed, TreeExpandStatus
+## Version: 16001-53
+## X-Website: https://github.com/uncle-bone/WildAttune
+## X-License: All Rights Reserved
+embeds.xml
+Locales\Locales.xml
+WildAttuneMigrate.lua
+WildAttune.lua
+WildAttuneData.lua
+WildAttuneQuestGivers.lua
+WildAttuneClassQuests.lua
+WildAttuneDungeonSet.lua
+WildAttuneQuestRewards.lua
